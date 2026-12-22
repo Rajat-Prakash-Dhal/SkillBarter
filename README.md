@@ -58,4 +58,4 @@ The app follows a modern declarative UI approach where the UI state is reactivel
 4.  **Run:** Open the project in Android Studio (Hedgehog or later) and run on a device/emulator.
 
 ---
-*Developed by Rajat Prakash Dhal as part of a Technology Portfolio.*
+*Developed by Rajat Prakash Dhal as part of MindMatrix Internshp.*
